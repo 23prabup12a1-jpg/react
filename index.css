@@ -1,0 +1,110 @@
+/* index.css */
+
+/* Remove default margin and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+}
+
+/* Main App Container */
+.App {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Header Section */
+.header {
+  background-color: #007bff;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.header h1 {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 18px;
+}
+
+/* Bus Container */
+.bus-container {
+  padding: 20px;
+}
+
+/* Bus Card */
+.bus-card {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.bus-card h3 {
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.bus-card p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+/* Button Styling */
+.bus-card button,
+.form-container button {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.bus-card button:hover,
+.form-container button:hover {
+  background-color: darkgreen;
+}
+
+/* Booking Form */
+.form-container {
+  background-color: white;
+  margin: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.form-container h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+/* Input Fields */
+.form-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+/* Message */
+.form-container p {
+  margin-top: 10px;
+  color: blue;
+  font-weight: bold;
+}
